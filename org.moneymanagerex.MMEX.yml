@@ -34,8 +34,8 @@ modules:
       - --enable-intl
     sources:
       - type: archive
-        url: https://github.com/wxWidgets/wxWidgets/releases/download/v3.3.4/wxWidgets-3.3.4.tar.bz2
-        sha256: 815c16cafa4fcbfcf25c5c0a3418309c62257b8a3b6f91d85a1367a134f98c98
+        url: https://github.com/wxWidgets/wxWidgets/releases/download/v3.4.0/wxWidgets-3.4.0.tar.bz2
+        sha256: e23668b201f7be4379db70006e307414657a1739300c3720f5915947533031f9
         x-checker-data:
           type: json
           url: https://api.github.com/repos/wxWidgets/wxWidgets/releases/latest
@@ -49,8 +49,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/moneymanagerex/moneymanagerex
-        tag: v1.9.4
+        tag: v1.9.5
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
-        commit: 377d1f5bed96da377dce8f79a39939e86c300584
+        commit: 2a5613c2198b629f69ce9582af8f708bd437d6a1
